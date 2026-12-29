@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1000" viewBox="0 0 1440 1000" font-family="Arial,sans-serif">
+<rect width="1440" height="1000" fill="#f2f7f4"/><rect x="40" y="40" width="300" height="920" rx="28" fill="#14532d"/>
+<text x="70" y="115" font-size="36" font-weight="bold" fill="#fbbf24">ORIZZONTE</text><text x="70" y="158" font-size="24" fill="#fff">Gestionale associazione</text>
+<g font-size="25" fill="#e7f5ec"><text x="80" y="250">Libro soci</text><text x="80" y="328">Prima nota</text><text x="80" y="406">Verbali</text><text x="80" y="484">Incarichi Direttivo</text><text x="80" y="562">Guida e sicurezza</text><text x="80" y="640">Backup</text></g>
+<text x="400" y="112" font-size="42" font-weight="bold" fill="#14532d">Benvenuti in ORIZZONTE</text>
+<text x="400" y="154" font-size="24" fill="#5b6b60">Meno burocrazia, più territorio</text>
+<g><rect x="400" y="200" width="300" height="170" rx="24" fill="#fff"/><rect x="730" y="200" width="300" height="170" rx="24" fill="#fff"/><rect x="1060" y="200" width="320" height="170" rx="24" fill="#fff"/></g>
+<g font-size="21" fill="#5b6b60"><text x="428" y="250">Soci e volontari</text><text x="758" y="250">Ultimi movimenti</text><text x="1088" y="250">Ultimi verbali</text></g>
+<g font-size="36" font-weight="bold" fill="#14532d"><text x="428" y="310">In ordine</text><text x="758" y="310">Tracciati</text><text x="1088" y="310">Archiviati</text></g>
+<rect x="400" y="420" width="980" height="300" rx="24" fill="#fff"/>
+<text x="432" y="482" font-size="30" font-weight="bold" fill="#14532d">Prima riunione: cosa registrare?</text>
+<g font-size="24" fill="#333"><text x="432" y="545">✓ Presenze e incarichi del Direttivo</text><text x="432" y="605">✓ Verbale e decisioni approvate</text><text x="432" y="665">✓ Movimenti in prima nota contabile</text></g>
+<rect x="400" y="770" width="980" height="150" rx="24" fill="#14532d"/>
+<text x="432" y="835" font-size="28" font-weight="bold" fill="#fff">Volontari e soci liberi di operare sul territorio,</text>
+<text x="432" y="882" font-size="28" fill="#fbbf24">invece di perdere tempo nella burocrazia.</text></svg>
